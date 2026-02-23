@@ -1,0 +1,25 @@
+[
+  {
+    "polling": 500,
+    "timeout": 250,
+    "version": 1
+  },
+  {
+    "fn": "vazao instantanea",
+    "sv": 1,
+    "fc": 3,
+    "add": 8,
+    "qnt": 1,
+    "t": 5,
+    "dt": 4
+  },
+  {
+    "fn": "volume total",
+    "sv": 1,
+    "fc": 3,
+    "add": 10,
+    "qnt": 1,
+    "t": 5,
+    "dt": 4
+  }
+]
