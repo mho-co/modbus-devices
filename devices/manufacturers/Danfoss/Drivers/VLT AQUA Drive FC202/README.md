@@ -1,7 +1,13 @@
 # VLT AQUA Drive FC 202
 
 > [!WARNING]
-> **Não use estes arquivos para comandar o inversor.** Os comandos de partida e parada não funcionam: a palavra de controle vai para o endereço errado e com os bits trocados, então mandar parar pode não parar o motor. Tensão, corrente, rotação e alarmes não são lidos, porque a requisição usa uma função de escrita. Mapa antigo (v1), sem manutenção.
+> **Não use estes arquivos para comandar o inversor.** A palavra de controle vai para o endereço errado, com os bits na ordem errada e sem o bit 10 (dados válidos). Partida e parada pelo Keeper não funcionam: mandar parar pode não parar o motor.
+>
+> **Não corrija só uma parte.** Com o endereço e o bit 10 certos, mas os bits ainda na ordem errada, o comando de reset vira JOG e pode girar o motor.
+>
+> Tensão, corrente, rotação e alarmes também não são lidos, porque a requisição usa a função 06 (escrita) no lugar da 03 (leitura).
+>
+> Conferido no manual do fabricante, no código do software v1 e em simulação, não testado em equipamento físico.
 
 ![artigo](https://www.danfoss.com/media/7728/vlt_lvd_aqu_adrive_fc202.jpg?anchor=center&mode=crop&width=1050)
 

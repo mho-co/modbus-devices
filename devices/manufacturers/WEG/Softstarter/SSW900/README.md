@@ -1,7 +1,9 @@
 # SSW900
 
 > [!WARNING]
-> **A corrente lida com este `mbclient.json` sai errada.** O manual envia primeiro a parte menos significativa do valor de 32 bits, então essa leitura precisa de word-swap (`"ws": true`), que o arquivo não tem. Sem manutenção.
+> **A corrente lida com este `mbclient.json` sai errada.** Ela ocupa 32 bits e o manual coloca a parte menos significativa primeiro, então a leitura precisa de word-swap, ao contrário do que diz o fim desta página. Uma corrente de 2,3 A (valor 23) é lida como 1507328.
+>
+> Conferido no manual do fabricante e no código do software v1, não testado em equipamento físico.
 
 ![artigo](https://static.weg.net/medias/images/h36/h8c/WDC_Soft-Starters_SSW900_1200Wx1200H.jpg)
 

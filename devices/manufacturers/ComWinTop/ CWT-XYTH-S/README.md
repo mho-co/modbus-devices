@@ -1,5 +1,8 @@
 # CWT-XYTH-S
 
+> [!WARNING]
+> **A temperatura mostrada pelo `main.js` pode estar errada (não confirmado).** Se o sensor enviar a temperatura em décimos de grau, 25,0 °C aparece como -15 °C. O manual deste sensor não está no repositório: confira a escala antes de usar. Não testado em equipamento físico.
+
 
 ![artigo](https://store.comwintop.com/cdn/shop/products/CWT-XYTH-S.jpg?v=1637912449)
 

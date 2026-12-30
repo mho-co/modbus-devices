@@ -1,27 +1,9 @@
 # Modbus Devices
 
-[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/mho-co/modbus-devices/blob/master/README.en.md)
-
 > [!WARNING]
-> **Repositório sem manutenção.** Os mapas e programas foram escritos para o software v1 dos equipamentos MHO Keeper e ficam aqui só como referência. O software v2 não lê estes arquivos `mbclient.json` direto: veja como [migrar do Modbus v1 para o v2](https://docs.mhott.com/docs/iot-devices/system/basic/protocols/modbus-v1-migration).
->
-> **Não use os arquivos que escrevem no equipamento em motores, válvulas ou outras cargas reais.** Alguns têm falhas conhecidas, listadas abaixo. Confira qualquer endereço no manual do fabricante e teste em bancada, sem a carga ligada.
->
-> Para um projeto novo, use a [documentação atual do Modbus](https://docs.mhott.com/docs/iot-devices/system/basic/protocols/modbus-client). As páginas pedem login.
+> **Repositório sem manutenção.** Os exemplos são do firmware v1 dos equipamentos MHO Keeper: não use para comandar equipamentos sem conferir o manual do fabricante e testar com a carga desligada.
 
-## Falhas conhecidas
-
-| Equipamento | O que pode acontecer |
-|---|---|
-| [Danfoss VLT AQUA FC 202](<devices/manufacturers/Danfoss/Drivers/VLT AQUA Drive FC202>) | Os comandos de partida e parada não funcionam: mandar parar pode não parar o motor. Tensão, corrente, rotação e alarmes não são lidos. |
-| [Waveshare 8ch Current Output](<devices/manufacturers/waveshare/8ch Current Output>) | O programa manda 20 mA no canal 1 sempre que o equipamento liga. |
-| [Keeper como Modbus Server](devices/manufacturers/MHO/Keeper) | Se o mestre para, as saídas ficam no último estado. |
-| [Keeper como Modbus Client](devices/manufacturers/MHO/Keeper) | Quando o mestre reinicia, ele desliga as 16 saídas do outro Keeper até o programa escrever de novo. |
-| [Phoenix Contact EEM-EM355](<devices/manufacturers/Phoenix Contact/Energy meters/EEM-EM355 2908578>) | O mapa não corresponde ao manual: as leituras falham ou saem erradas. |
-| [WEG SSW900](<devices/manufacturers/WEG/Softstarter/SSW900>) | A corrente sai errada, porque falta o word-swap. |
-| [Novus NP785-05](devices/manufacturers/Novus/NP785-05) | O programa é de um sensor de temperatura e umidade, não de pressão. |
-
-Os outros mapas não têm garantia de estar corretos.
+[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/mho-co/modbus-devices/blob/master/README.en.md)
 
 Repositório com documentação e arquivos padronizados para leitura de arquivos modbus em equipamentos comerciais de diversos fabricantes. O objetivo deste repositório é centralizar manuais de modbus e resumir os parâmetros de comunicação necessários para estabelecer a comunicação. 
 
