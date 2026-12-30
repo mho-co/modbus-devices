@@ -1,5 +1,8 @@
 # NP785-05
 
+> [!WARNING]
+> **O `main.js` não serve para este sensor.** Ele foi copiado de um sensor de temperatura e umidade, e os valores que mostra não são de pressão. Sem manutenção.
+
 
 ![artigo]()
 

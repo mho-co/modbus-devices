@@ -1,5 +1,8 @@
 # SSW900
 
+> [!WARNING]
+> **A corrente lida com este `mbclient.json` sai errada.** O manual envia primeiro a parte menos significativa do valor de 32 bits, então essa leitura precisa de word-swap (`"ws": true`), que o arquivo não tem. Sem manutenção.
+
 ![artigo](https://static.weg.net/medias/images/h36/h8c/WDC_Soft-Starters_SSW900_1200Wx1200H.jpg)
 
 Softstarter SSW900

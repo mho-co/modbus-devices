@@ -1,5 +1,8 @@
 # VLT AQUA Drive FC 202
 
+> [!WARNING]
+> **Não use estes arquivos para comandar o inversor.** Os comandos de partida e parada não funcionam: a palavra de controle vai para o endereço errado e com os bits trocados, então mandar parar pode não parar o motor. Tensão, corrente, rotação e alarmes não são lidos, porque a requisição usa uma função de escrita. Mapa antigo (v1), sem manutenção.
+
 ![artigo](https://www.danfoss.com/media/7728/vlt_lvd_aqu_adrive_fc202.jpg?anchor=center&mode=crop&width=1050)
 
 Inversor de frequência VLT FC 202

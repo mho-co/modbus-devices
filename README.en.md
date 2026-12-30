@@ -2,6 +2,9 @@
 
 [![pt-br](https://img.shields.io/badge/lang-pt--br-green.svg)](https://github.com/mho-co/modbus-devices/blob/master/README.md)
 
+> [!WARNING]
+> **Unmaintained repository.** These maps and programs were written for the v1 software of MHO Keeper devices and are kept for reference only. **Do not use the files that write to equipment on real motors, valves or other loads**: some have known faults, listed in the [Portuguese README](README.md#falhas-conhecidas). Check every address against the manufacturer's manual. For new projects, see the [current Modbus documentation](https://docs.mhott.com/docs/iot-devices/system/basic/protocols/modbus-client) (in Portuguese, login required).
+
 Repository with documentation and standardized files for reading Modbus files from commercial equipment of various manufacturers. The purpose of this repository is to centralize Modbus manuals and summarize the communication parameters needed to establish communication.
 
 The communication parameters (addresses and data format) are based on the documentation from [modbus.org](https://modbus.org) and defined as normal when the data is arranged in big-endian format and starts at address 0. The definitions are the same as those interpreted by Modbus Poll software, for example.

@@ -1,5 +1,8 @@
 # EEM-EM355
 
+> [!WARNING]
+> **O `modbusclient.json` não corresponde ao manual deste medidor.** Ele lê valores float com a função 04 a partir do endereço 0. No manual, a função é a 03, os valores float começam no endereço 4096 e os do endereço 0 são inteiros. Sem manutenção.
+
 ![artigo](https://caas.phoenixcontact.com/caas/v1/stable/media/221670/full/b408?format=jpg)
 
 Multimedidor de energia Phoenix Contact.
