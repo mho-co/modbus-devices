@@ -1,5 +1,10 @@
 # NP785-05
 
+> [!WARNING]
+> **O `main.js` não serve para este sensor.** Ele é igual ao programa de um sensor de temperatura e umidade, e os valores que mostra não são de pressão.
+>
+> Conferido no código do software v1 e em simulação, não testado em equipamento físico.
+
 
 ![artigo]()
 

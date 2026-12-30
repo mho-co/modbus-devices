@@ -1,5 +1,8 @@
 # Modbus Devices
 
+> [!WARNING]
+> **Unmaintained repository.** These examples are for the v1 firmware of MHO Keeper devices: do not use them to control equipment without checking the manufacturer's manual and testing with the load disconnected.
+
 [![pt-br](https://img.shields.io/badge/lang-pt--br-green.svg)](https://github.com/mho-co/modbus-devices/blob/master/README.md)
 
 Repository with documentation and standardized files for reading Modbus files from commercial equipment of various manufacturers. The purpose of this repository is to centralize Modbus manuals and summarize the communication parameters needed to establish communication.
