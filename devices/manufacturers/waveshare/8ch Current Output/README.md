@@ -1,7 +1,7 @@
 # WAVESHARE 8CH ANALOG OUTPUT
 
 > [!WARNING]
-> **Não rode o `main.js` com uma carga ligada.** Ele manda 20 mA (fundo de escala) no canal 1 sempre que o programa roda, sem nenhuma condição. Uma válvula ou um inversor nesse canal pode ir a 100% assim que o Keeper liga.
+> **Não rode o `main.js` com uma carga ligada.** Ele manda o valor 20000 (20 mA, segundo o comentário do programa) no canal 1 sempre que o programa roda, sem nenhuma condição. Uma válvula ou um inversor nesse canal pode ir a 100% assim que o Keeper liga.
 >
 > Conferido no código do software v1 e em simulação, não testado em equipamento físico.
 

@@ -1,11 +1,11 @@
 # VLT AQUA Drive FC 202
 
 > [!WARNING]
-> **Não use estes arquivos para comandar o inversor.** A palavra de controle vai para o endereço errado, com os bits na ordem errada e sem o bit 10 (dados válidos). Partida e parada pelo Keeper não funcionam: mandar parar pode não parar o motor.
+> **Não use estes arquivos para comandar o inversor.** A palavra de controle cai no registro da referência de velocidade, com os bits na ordem errada e sem o bit 10 (dados válidos). Partida e parada pelo Keeper não funcionam: mandar parar pode não parar o motor.
 >
-> **Não corrija só uma parte.** Com o endereço e o bit 10 certos, mas os bits ainda na ordem errada, o comando de reset vira JOG e pode girar o motor.
+> **Não corrija só uma parte.** Com o endereço e o bit 10 certos, mas os bits ainda na ordem errada, o comando de reset vira JOG. Também faltam os bits 2 a 5, que precisam estar em 1 para o motor girar.
 >
-> Tensão, corrente, rotação e alarmes também não são lidos, porque a requisição usa a função 06 (escrita) no lugar da 03 (leitura).
+> O estado do inversor (ligado, falha) sai errado, porque a leitura também usa o endereço errado. Tensão, corrente, rotação e alarmes não são lidos, porque a requisição usa a função 06 (escrita) no lugar da 03 (leitura).
 >
 > Conferido no manual do fabricante, no código do software v1 e em simulação, não testado em equipamento físico.
 

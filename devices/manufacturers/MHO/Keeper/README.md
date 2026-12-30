@@ -5,9 +5,9 @@
 >
 > `main-server.js` libera todas as saídas, inclusive as de erro, para o mestre da rede e não verifica a comunicação. Se o mestre para, as saídas ficam no último estado.
 >
-> `mbclient.json` escreve nas 16 saídas do outro Keeper o tempo todo, começando em desligado. Quando o mestre reinicia, ele desliga todas de uma vez até o programa escrever de novo.
+> `mbclient.json` escreve nas 16 saídas do outro Keeper o tempo todo, começando em desligado. Quando o mestre reinicia, ele desliga de uma vez todas as que o outro Keeper liberou, até o programa escrever de novo.
 >
-> Conferido no código do software v1 e em simulação, não testado em equipamento físico.
+> Conferido no código do software v1, não testado em equipamento físico.
 
 
 ## Ligação Elétrica
